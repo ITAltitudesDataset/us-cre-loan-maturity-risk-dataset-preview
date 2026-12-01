@@ -339,3 +339,8 @@ Underlying source materials and IT Altitudes' original value-added documentation
 - [Geothermal Electricity Capacity](https://github.com/ITAltitudesDataset/geothermal-electricity-capacity-dataset)
 
 **[Explore Our Complete Dataset Catalog](https://github.com/ITAltitudesDataset)**
+
+
+## Jupyter Notebook Preview Walkthrough
+
+Explore the dataset with a reproducible Python notebook: [US_CRE_Loan_Maturity_Preview_Exploration.ipynb](US_CRE_Loan_Maturity_Preview_Exploration.ipynb). The notebook uses only the public 50-row preview and includes dataset-specific exploratory analysis and limitations.
