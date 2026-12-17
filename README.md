@@ -5,6 +5,8 @@
 
 # US CRE Loan Maturity & Risk Reference Dataset
 
+**Research reported U.S. commercial mortgage loan characteristics with 554 curated entries. Explore 50 sample records first, then choose the complete Excel buyer kit or CSV edition.**
+
 ### 🛒 Get the Complete Dataset
 
 **[Purchase the Full Dataset on Gumroad](https://italtitudes.gumroad.com/l/cyvqx)**
@@ -45,8 +47,8 @@ Explore the dataset before purchasing. The repository provides **50 selected loa
 
 | Format | Recommended Use | Download |
 |---|---|---|
-| Excel (.xlsx) | Spreadsheet exploration and sample review | [View Excel Preview](https://github.com/ITAltitudesDataset/us-cre-loan-maturity-risk-dataset-preview) |
-| CSV (.csv) | Python, R, SQL, Power BI, and analytical workflows | [View CSV Preview](https://github.com/ITAltitudesDataset/us-cre-loan-maturity-risk-dataset-preview) |
+| Excel (.xlsx) | Spreadsheet exploration and sample review | [Download Excel Preview](https://raw.githubusercontent.com/ITAltitudesDataset/us-cre-loan-maturity-risk-dataset-preview/main/US_CRE_50_Row_Preview.xlsx) |
+| CSV (.csv) | Python, R, SQL, Power BI, and analytical workflows | [Download CSV Preview](https://raw.githubusercontent.com/ITAltitudesDataset/us-cre-loan-maturity-risk-dataset-preview/main/US_CRE_CSV_50_Row_Preview.csv) |
 | JSON (.json) | Application development, structured data processing, and integration testing | [Download JSON Preview](US_CRE_50_Row_Buyer_Preview.json) |
 
 ### Preview Details
