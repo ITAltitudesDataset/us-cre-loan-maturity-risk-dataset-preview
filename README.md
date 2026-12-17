@@ -7,13 +7,31 @@
 
 **Explore reported U.S. commercial mortgage loan characteristics through 554 curated entries. Review 50 sample records before choosing the complete Excel buyer kit or CSV edition.**
 
-### 🛒 Get the Complete Dataset
+## Start Here — Evaluate Before You Buy
 
-**[Purchase the Full Dataset on Gumroad](https://italtitudes.gumroad.com/l/cyvqx)**
+**Built for:** CRE lending and underwriting teams, debt advisors, portfolio researchers, and financial analysts who need structured historical CMBS loan reference information.
 
-**Price: $189 | Full Buyer Kit Available in Excel & CSV Editions**
+**What you can explore:** reported maturity dates, original loan amounts, interest rates, property/portfolio names, states, trust identifiers, and reporting-period information where available.
 
-**Free 50-Row Preview: Excel (.xlsx) | CSV (.csv) | JSON (.json)**
+**Three-step buyer path**
+
+1. **Preview the data:** download the 50-record Excel, CSV, or JSON sample below.
+2. **Check field fit:** review the columns, sample reporting period, and limitations before using the data in your workflow.
+3. **Choose the edition:** the complete 554-entry dataset is offered in Excel buyer-kit and CSV editions.
+
+### Free 50-Record Preview
+
+- [Download Excel Preview](https://raw.githubusercontent.com/ITAltitudesDataset/us-cre-loan-maturity-risk-dataset-preview/main/US_CRE_50_Row_Preview.xlsx)
+- [Download CSV Preview](https://raw.githubusercontent.com/ITAltitudesDataset/us-cre-loan-maturity-risk-dataset-preview/main/US_CRE_CSV_50_Row_Preview.csv)
+- [Download JSON Preview](https://raw.githubusercontent.com/ITAltitudesDataset/us-cre-loan-maturity-risk-dataset-preview/main/US_CRE_50_Row_Buyer_Preview.json)
+
+### Get the Complete Dataset
+
+**$189 | Excel Buyer Kit or CSV Edition**
+
+[View the complete dataset on Gumroad](https://italtitudes.gumroad.com/l/cyvqx)
+
+**Data context:** The published 50-row JSON preview shows a reporting-period end of 2022-02-11. The dataset is a static reference snapshot, not a live loan-status feed. Check the reporting dates and source documentation before treating any maturity or balance as current.
 
 ---
 
@@ -49,7 +67,7 @@ Explore the dataset before purchasing. The repository provides **50 selected loa
 |---|---|---|
 | Excel (.xlsx) | Spreadsheet exploration and sample review | [Download Excel Preview](https://raw.githubusercontent.com/ITAltitudesDataset/us-cre-loan-maturity-risk-dataset-preview/main/US_CRE_50_Row_Preview.xlsx) |
 | CSV (.csv) | Python, R, SQL, Power BI, and analytical workflows | [Download CSV Preview](https://raw.githubusercontent.com/ITAltitudesDataset/us-cre-loan-maturity-risk-dataset-preview/main/US_CRE_CSV_50_Row_Preview.csv) |
-| JSON (.json) | Application development, structured data processing, and integration testing | [Download JSON Preview](US_CRE_50_Row_Buyer_Preview.json) |
+| JSON (.json) | Application development, structured data processing, and integration testing | [Download JSON Preview](https://raw.githubusercontent.com/ITAltitudesDataset/us-cre-loan-maturity-risk-dataset-preview/main/US_CRE_50_Row_Buyer_Preview.json) |
 
 ### Preview Details
 
