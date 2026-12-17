@@ -5,7 +5,7 @@
 
 # US CRE Loan Maturity & Risk Reference Dataset
 
-**Research reported U.S. commercial mortgage loan characteristics with 554 curated entries. Explore 50 sample records first, then choose the complete Excel buyer kit or CSV edition.**
+**Explore reported U.S. commercial mortgage loan characteristics through 554 curated entries. Review 50 sample records before choosing the complete Excel buyer kit or CSV edition.**
 
 ### 🛒 Get the Complete Dataset
 
