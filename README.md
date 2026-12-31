@@ -35,6 +35,10 @@
 
 ---
 
+## Available on Snowflake Marketplace
+
+Explore the US CRE Loan Maturity & Risk Reference Dataset listing on Snowflake Marketplace: [View listing](https://app.snowflake.com/marketplace/listing/GZ2FQZCLSA0NN).
+
 ## About the Dataset
 
 The **US CRE Loan Maturity & Risk Reference Dataset**, prepared by **IT Altitudes Inc.**, provides structured U.S. commercial real estate loan information curated from publicly available SEC EDGAR filings.
